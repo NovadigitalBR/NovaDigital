@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070d">
+  <meta name="description" content="NOVA DIGITAL — criatividade e tecnologia para transformar ideias em realidade.">
+  <title>NOVA DIGITAL — Sua ideia. Nosso próximo nível.</title>
+  <style>
+    :root {
+      --bg:#05070d; --panel:#0c1424; --panel2:#101d32; --blue:#0866ff;
+      --cyan:#00c8ff; --white:#f7f9ff; --muted:#a8b5cc; --line:rgba(145,177,230,.16);
+      --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(5,7,13,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.04em}
+    .brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#041020;font-size:23px;font-weight:1000;box-shadow:0 0 28px #0866ff55}
+    .brand span:last-child{color:var(--cyan);font-size:.72em;letter-spacing:.22em;display:block;margin-top:-5px}
+    nav{display:flex;align-items:center;gap:26px;color:var(--muted);font-size:14px}
+    nav a:hover,.text-link:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;background:linear-gradient(110deg,var(--blue),#078be9);color:white;font-weight:750;border:1px solid #4aa2ff55;box-shadow:0 10px 30px #0866ff30;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .btn.secondary{background:transparent;box-shadow:none;border:1px solid var(--line)}
+    .hero{padding:100px 0 86px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#0866ff22;filter:blur(100px);right:-170px;top:-150px;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#7fcaff;text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:800}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.03;letter-spacing:-.055em;margin:20px 0}
+    .gradient{background:linear-gradient(100deg,#fff 12%,#5bbcff 62%,#00d2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:590px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .visual{min-height:360px;display:grid;place-items:center;position:relative}
+    .orbit{width:min(330px,78vw);aspect-ratio:1;border:1px solid #168bff55;border-radius:50%;display:grid;place-items:center;transform:rotate(-18deg);box-shadow:0 0 70px #0866ff1c,inset 0 0 55px #0866ff12}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #00c8ff55;border-radius:50%;inset:24px;transform:rotate(42deg)}
+    .orbit:after{inset:52px;border-color:#0866ff66;transform:rotate(-62deg)}
+    .big-n{font-size:170px;line-height:1;font-weight:1000;letter-spacing:-.12em;background:linear-gradient(145deg,#00d5ff,#0754ff 65%,#022b83);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 15px 60px #0866ff44;transform:rotate(18deg);padding-right:22px}
+    .float-tag{position:absolute;background:#101d32;border:1px solid var(--line);border-radius:13px;padding:10px 14px;color:#cfe6ff;font-size:12px;box-shadow:0 12px 40px #0008}
+    .tag-one{top:35px;right:0}.tag-two{bottom:35px;left:0}
+    section{padding:82px 0}
+    .section-head{max-width:650px;margin-bottom:34px}
+    .kicker{color:var(--cyan);text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}
+    h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 14px}
+    .sub{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(160deg,#101d32,#09111f);border:1px solid var(--line);border-radius:18px;padding:25px;min-height:220px}
+    .icon{width:45px;height:45px;border-radius:13px;background:#0866ff22;border:1px solid #168bff55;display:grid;place-items:center;color:#55c8ff;font-size:21px;margin-bottom:19px}
+    h3{margin:0 0 8px;font-size:19px}
+    .card p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:linear-gradient(180deg,transparent,#0a1220 50%,transparent)}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+    .about-box{border:1px solid var(--line);border-radius:22px;padding:28px;background:radial-gradient(circle at 80% 0,#0866ff25,transparent 55%),#0b1423}
+    .stat{font-size:48px;font-weight:900;color:var(--cyan);letter-spacing:-.06em}
+    .values{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+    .value{padding:15px;border-radius:13px;background:#101d32;border:1px solid var(--line);font-size:14px}
+    .portfolio{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#0c1424}
+    .project-art{height:180px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#087dff55,transparent 42%),linear-gradient(135deg,#0c1830,#05070d);font-size:32px;font-weight:950;letter-spacing:.08em}
+    .project-art.alt{background:radial-gradient(circle at 70% 30%,#00c8ff44,transparent 40%),linear-gradient(135deg,#0c1830,#05070d)}
+    .project-copy{padding:18px}.project-copy p{color:var(--muted);font-size:13px;margin:5px 0 0}
+    .contact{background:linear-gradient(135deg,#0b1c39,#07101d);border:1px solid #168bff44;border-radius:24px;padding:clamp(25px,5vw,48px);display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .contact p{color:var(--muted);max-width:600px;margin-bottom:0}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);padding:9px 12px;border-radius:10px;font-size:18px}
+    @media(max-width:800px){
+      nav{display:none;position:absolute;top:76px;left:0;right:0;background:#080d17;padding:18px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}
+      .hero{padding:70px 0 55px}.hero-grid,.about-grid{grid-template-columns:1fr;gap:25px}
+      .visual{min-height:280px}.orbit{width:250px}.big-n{font-size:130px}
+      section{padding:62px 0}.cards{grid-template-columns:1fr}.portfolio{grid-template-columns:1fr}
+      .contact{align-items:flex-start;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="NOVA DIGITAL início">
+      <span class="brand-mark">N</span>
+      <span>NOVA<span>DIGITAL</span></span>
+    </a>
+    <nav id="menu">
+      <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="#contato">Fale com a gente</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Ideias que ganham vida</div>
+        <h1>Sua ideia.<br><span class="gradient">Nosso próximo nível.</span></h1>
+        <p class="lead">Criatividade e tecnologia para transformar ideias em experiências digitais marcantes. A NOVA DIGITAL está pronta para construir o próximo passo com você.</p>
+        <div class="actions">
+          <a class="btn" href="#servicos">Conheça nossos serviços ↗</a>
+          <a class="btn secondary" href="#sobre">Conheça a NOVA</a>
+        </div>
+      </div>
+      <div class="visual" aria-label="Símbolo estilizado da NOVA DIGITAL">
+        <div class="orbit"><div class="big-n">N</div></div>
+        <div class="float-tag tag-one">✦ Criatividade em movimento</div>
+        <div class="float-tag tag-two">● Tecnologia + Ideias</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">O que fazemos</div>
+        <h2>Soluções digitais para <span class="gradient">ideias em crescimento.</span></h2>
+        <p class="sub">Serviços que a NOVA DIGITAL está estruturando para ajudar marcas e projetos a se apresentarem melhor no mundo digital.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">✳</div><h3>Design & identidade</h3><p>Artes para redes sociais, materiais visuais e identidade de marca com personalidade.</p></article>
+        <article class="card"><div class="icon">▶</div><h3>Vídeos & conteúdo</h3><p>Edição de vídeos curtos e peças criativas para apresentar produtos, serviços e ideias.</p></article>
+        <article class="card"><div class="icon">⌘</div><h3>Presença digital</h3><p>Organização de conteúdo e apoio para marcas construírem uma presença online consistente.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-box">
+        <div class="stat">ND.</div>
+        <h3>Novas ideias. Novas possibilidades.</h3>
+        <p class="sub">Uma marca jovem, criativa e conectada ao futuro.</p>
+      </div>
+      <div>
+        <div class="kicker">Sobre a NOVA DIGITAL</div>
+        <h2>Pequena no começo.<br><span class="gradient">Grande nas ideias.</span></h2>
+        <p class="sub">A NOVA DIGITAL nasce com o propósito de explorar a criatividade e a tecnologia para transformar boas ideias em projetos digitais. Nosso foco é aprender, criar com cuidado e evoluir junto com cada projeto.</p>
+        <div class="values">
+          <div class="value">✦ Criatividade</div><div class="value">↗ Evolução constante</div>
+          <div class="value">◎ Atenção aos detalhes</div><div class="value">⌘ Tecnologia acessível</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Projetos demonstrativos</div>
+        <h2>Um espaço para <span class="gradient">mostrar ideias.</span></h2>
+        <p class="sub">Estes são exemplos conceituais para apresentar a direção criativa da marca. Serão substituídos por trabalhos reais conforme o portfólio crescer.</p>
+      </div>
+      <div class="portfolio">
+        <article class="project"><div class="project-art">NOVA / BRAND</div><div class="project-copy"><h3>Identidade NOVA</h3><p>Conceito visual da própria marca, com preto, azul elétrico e ciano.</p></div></article>
+        <article class="project"><div class="project-art alt">IDEIA → DIGITAL</div><div class="project-copy"><h3>Conceito de campanha</h3><p>Exemplo fictício de linguagem visual para uma campanha digital.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <div class="kicker">Vamos conversar?</div>
+          <h2>Seu próximo projeto começa com uma ideia.</h2>
+          <p>Em breve, este espaço terá os canais oficiais de contato da NOVA DIGITAL. Enquanto isso, você pode voltar aqui para conhecer nossos serviços e projetos.</p>
+        </div>
+        <a class="btn secondary" href="#inicio">Voltar ao início ↑</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong style="color:#fff">NOVA <span style="color:#00c8ff">DIGITAL</span></strong><br>Sua ideia. Nosso próximo nível.</div>
+    <div>© <span id="year"></span> NOVA DIGITAL. Todos os direitos reservados.</div>
+  </div>
+</footer>
+<script>
+  const menu = document.getElementById('menu');
+  const menuBtn = document.getElementById('menuBtn');
+  menuBtn.addEventListener('click', () => {
+    const opened = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(opened));
+    menuBtn.textContent = opened ? '✕' : '☰';
+  });
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    menu.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰';
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
