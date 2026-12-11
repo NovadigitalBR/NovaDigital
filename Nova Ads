@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA ADS | NOVA DIGITAL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071426;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header,main,footer{padding:24px;max-width:950px;margin:auto}
+header{border-bottom:1px solid #23415e}
+a{color:#35d8ff;text-decoration:none}
+h1{font-size:clamp(36px,8vw,60px);line-height:1.1}
+h2{color:#35d8ff}
+p,li{color:#c5d3e2}
+img{width:100%;border-radius:16px;margin:20px 0}
+.card{background:#10243b;border:1px solid #23415e;border-radius:15px;padding:20px;margin:18px 0}
+.notice{border-left:3px solid #35d8ff;padding:15px;background:#10243b}
+</style>
+</head>
+<body>
+<header><a href="../index.html"><strong>NOVA DIGITAL</strong></a></header>
+<main>
+<p><a href="../index.html">← Voltar ao portfólio</a></p>
+<p>NOVA ADS · CAMPANHAS DIGITAIS</p>
+<h1>NOVA ADS</h1>
+<p>Ideias de campanhas digitais com comunicação estratégica.</p>
+<img src="../images/nova-ads.png" alt="Projeto NOVA ADS">
+<section class="card">
+<h2>Objetivo</h2>
+<p>Apresentar uma campanha conceitual orientada a objetivos e comunicação relevante.</p>
+</section>
+<section class="card">
+<h2>Direção criativa</h2>
+<p>Mensagem principal clara, chamada para ação e peças visuais de exemplo.</p>
+</section>
+<section class="card">
+<h2>Entregáveis conceituais</h2>
+<ul>
+<li>Ideia de campanha</li>
+<li>Público hipotético</li>
+<li>Peças demonstrativas</li>
+<li>Indicadores sugeridos</li>
+</ul>
+</section>
+<p class="notice"><strong>Estudo conceitual:</strong> projeto fictício de portfólio. Não representa trabalho realizado para um cliente real.</p>
+</main>
+<footer>© NOVA DIGITAL — Sua ideia. Nosso próximo nível.</footer>
+</body>
+</html>
