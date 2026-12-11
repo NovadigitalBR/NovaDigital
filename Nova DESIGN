@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA DESIGN | NOVA DIGITAL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071426;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header,main,footer{padding:24px;max-width:950px;margin:auto}
+header{border-bottom:1px solid #23415e}
+a{color:#35d8ff;text-decoration:none}
+h1{font-size:clamp(36px,8vw,60px);line-height:1.1}
+h2{color:#35d8ff}
+p,li{color:#c5d3e2}
+img{width:100%;border-radius:16px;margin:20px 0}
+.card{background:#10243b;border:1px solid #23415e;border-radius:15px;padding:20px;margin:18px 0}
+.notice{border-left:3px solid #35d8ff;padding:15px;background:#10243b}
+</style>
+</head>
+<body>
+<header><a href="../index.html"><strong>NOVA DIGITAL</strong></a></header>
+<main>
+<p><a href="../index.html">← Voltar ao portfólio</a></p>
+<p>NOVA DESIGN · IDENTIDADE VISUAL</p>
+<h1>NOVA DESIGN</h1>
+<p>Transformar ideias em identidades visuais marcantes e profissionais.</p>
+<img src="../images/nova-design.png" alt="Projeto NOVA DESIGN">
+<section class="card">
+<h2>Objetivo</h2>
+<p>Demonstrar uma identidade visual moderna, consistente e fácil de reconhecer.</p>
+</section>
+<section class="card">
+<h2>Direção criativa</h2>
+<p>Azul elétrico, ciano, branco e tons escuros, com tipografia moderna e elementos geométricos.</p>
+</section>
+<section class="card">
+<h2>Entregáveis conceituais</h2>
+<ul>
+<li>Conceito de marca</li>
+<li>Paleta de cores</li>
+<li>Direção visual</li>
+<li>Aplicações demonstrativas</li>
+</ul>
+</section>
+<p class="notice"><strong>Estudo conceitual:</strong> projeto fictício de portfólio. Não representa trabalho realizado para um cliente real.</p>
+</main>
+<footer>© NOVA DIGITAL — Sua ideia. Nosso próximo nível.</footer>
+</body>
+</html>
